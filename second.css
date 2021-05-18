@@ -1,0 +1,402 @@
+﻿ .container {
+            width: 980px;
+            margin: 0 auto;
+            background-color: rgb(45,58,75);
+        }
+
+        .clear {
+            clear: both;
+        }
+
+        body {
+            font-family: 'Oswald', sans-serif;
+            background-color: rgb(212,219,227);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        ul {
+            margin: 0;
+            padding: 0;
+        }
+
+        h1, h2, h3 {
+            margin: 0;
+            padding: 0;
+        }
+
+        .cart1 {
+            background-color: rgba(86,102,115,.9);
+            color: white;
+            width: 850px;
+            padding-top: 100px;
+            padding-bottom: 80px;
+            padding-left: 150px;
+            padding-right: 200px;
+            float: right;
+            margin-right: -60px;
+            box-shadow:10px 25px 35px rgba(0,0,0,.5);
+        }
+
+        .sepline {
+            height: 2px;
+            width: 290px;
+            background-color: rgb(212,219,227);
+            margin-top: 30px;
+        }
+
+        .sep h2 {
+            margin-top: 20px;
+            margin-bottom: 20px;
+            font-size: 40px;
+        }
+
+        .cart1 p {
+            font-size: 15px;
+            color: rgb(204,212,216);
+            text-align: justify;
+            line-height: 40px;
+            padding-top: 10px;
+        }
+
+
+
+        .menu {
+            color: white;
+            font-size: 130px;
+            font-weight: 800;
+            margin-left: 100px;
+        }
+
+            .menu i {
+                float: left;
+                list-style: none;
+                margin-bottom: -70px;
+                font-style: normal;
+                letter-spacing: 100px;
+            }
+
+        .out {
+            padding-top: 100px;
+        }
+
+        .yellowout .yellow {
+            position: relative;
+            top: 0;
+        }
+
+        .yellowout {
+            margin-top: 300px;
+        }
+
+            .yellowout .yellowback {
+                width: 1150px;
+                height: 480px;
+                position: relative;
+                top: 0;
+                background-color: rgb(190,195,79);
+                margin-left: -40px;
+                box-shadow:10px 25px 35px rgba(0,0,0,.5);
+            }
+
+        .left {
+            float: left;
+            margin-left: -50px;
+            width: 550px;
+            height: 400px;
+            margin-top: -30px;
+            background-color: rgb(254,254,254);
+            text-align: center;
+             box-shadow:10px 25px 35px rgba(0,0,0,.5);
+        }
+
+            .left .cod h2 {
+                color: rgb(204,189,186);
+                font-size: 30px;
+                padding: 40px;
+            }
+
+            .left .cod span {
+                font-size: 35px;
+                color: rgb(114,127,135);
+                letter-spacing: 10px;
+                font-weight: 700;
+            }
+
+        .right {
+            width: 600px;
+            float: left;
+        }
+
+            .right img {
+                margin-top: -85px;
+                box-shadow: 0px 25px 80px rgba(45,58,75,.8);
+            }
+
+        .cod .topline {
+            height: 2px;
+            width: 400px;
+            background-color: rgba(45,58,75,.3);
+            margin: 0 auto;
+            margin-top: 30px;
+        }
+
+        .cod .topline2 {
+            height: 2px;
+            width: 270px;
+            background-color: rgba(45,58,75,.3);
+            margin: 0 auto;
+        }
+
+        .cod .topline3 {
+            height: 2px;
+            width: 350px;
+            background-color: rgba(45,58,75,.3);
+            margin: 0 auto;
+            margin-top: 5px;
+        }
+
+        .cod .topline4 {
+            height: 2px;
+            width: 270px;
+            background-color: rgba(45,58,75,.3);
+            margin: 0 auto;
+            margin-top: 5px;
+        }
+
+        .cod .topline5 {
+            height: 2px;
+            width: 270px;
+            background-color: rgba(45,58,75,.3);
+            margin: 0 auto;
+            margin-top: 40px;
+        }
+
+        .cod .pera {
+            color: rgb(107,124,132);
+            font-size: 15px;
+            width: 180px;
+            line-height: 30px;
+            margin: 0 auto;
+        }
+
+        .fruit2 {
+            margin-top: 300px;
+        }
+
+            .fruit2 .appleback {
+                width: 1150px;
+                height: 500px;
+                background-color: rgba(204,81,74,.9);
+                margin-left: -110px;
+                box-shadow:10px 25px 35px rgba(0,0,0,.5);
+            }
+
+                .fruit2 .appleback .appimage {
+                    padding-top: 60px;
+                    float: right;
+                    margin-right: -50px;
+                    position: relative;
+                     
+                }
+
+        .left2 {
+            width: 550px;
+            height: 400px;
+            background-color: rgb(254,254,254);
+            text-align: center;
+            position: absolute;
+            margin-top: 150px;
+            margin-left: 50px;
+             box-shadow:10px 25px 35px rgba(0,0,0,.5);
+        }
+
+            .left2 .cod2 h2 {
+                color: rgb(204,189,186);
+                font-size: 30px;
+                padding: 40px;
+            }
+
+            .left2 .cod2 span {
+                font-size: 35px;
+                color: rgb(114,127,135);
+                letter-spacing: 10px;
+                font-weight: 700;
+            }
+
+        .cod2 .topline {
+            height: 2px;
+            width: 400px;
+            background-color: rgba(45,58,75,.3);
+            margin: 0 auto;
+            margin-top: 30px;
+        }
+
+        .cod2 .topline2 {
+            height: 2px;
+            width: 270px;
+            background-color: rgba(45,58,75,.3);
+            margin: 0 auto;
+        }
+
+        .cod2 .topline3 {
+            height: 2px;
+            width: 350px;
+            background-color: rgba(45,58,75,.3);
+            margin: 0 auto;
+            margin-top: 5px;
+        }
+
+        .cod2 .topline4 {
+            height: 2px;
+            width: 270px;
+            background-color: rgba(45,58,75,.3);
+            margin: 0 auto;
+            margin-top: 5px;
+        }
+
+        .cod2 .topline5 {
+            height: 2px;
+            width: 270px;
+            background-color: rgba(45,58,75,.3);
+            margin: 0 auto;
+            margin-top: 40px;
+        }
+
+        .cod2 .pera {
+            color: rgb(107,124,132);
+            font-size: 15px;
+            width: 180px;
+            line-height: 30px;
+            margin: 0 auto;
+        }
+
+        .lastportion {
+            margin-top: 350px;
+        }
+
+        .lastportionin {
+            width: 1150px;
+            height: 480px;
+            position: relative;
+            top: 0;
+            background-color: rgb(155,123,85);
+            margin-left: -40px;
+             box-shadow:10px 25px 35px rgba(0,0,0,.5);
+        }
+
+        .lastsmall {
+            position: relative;
+            top: 0;
+        }
+
+        .leftlast {
+            float: left;
+            margin-left: -50px;
+            width: 550px;
+            height: 400px;
+            margin-top: -30px;
+            background-color: rgb(254,254,254);
+            text-align: center;
+             box-shadow:10px 25px 35px rgba(0,0,0,.5);
+        }
+
+            .leftlast .codlast h2 {
+                color: rgb(204,189,186);
+                font-size: 30px;
+                padding: 40px;
+            }
+
+            .leftlast .codlast span {
+                font-size: 35px;
+                color: rgb(114,127,135);
+                letter-spacing: 10px;
+                font-weight: 700;
+            }
+
+        .codlast .toplinelast {
+            height: 2px;
+            width: 400px;
+            background-color: rgba(45,58,75,.3);
+            margin: 0 auto;
+            margin-top: 30px;
+        }
+
+        .codlast .topline2last {
+            height: 2px;
+            width: 270px;
+            background-color: rgba(45,58,75,.3);
+            margin: 0 auto;
+        }
+
+        .codlast .topline3last {
+            height: 2px;
+            width: 350px;
+            background-color: rgba(45,58,75,.3);
+            margin: 0 auto;
+            margin-top: 5px;
+        }
+
+        .codlast .topline4last {
+            height: 2px;
+            width: 270px;
+            background-color: rgba(45,58,75,.3);
+            margin: 0 auto;
+            margin-top: 5px;
+        }
+
+        .codlast .topline5last {
+            height: 2px;
+            width: 270px;
+            background-color: rgba(45,58,75,.3);
+            margin: 0 auto;
+            margin-top: 40px;
+        }
+
+        .codlast .pera {
+            color: rgb(107,124,132);
+            font-size: 15px;
+            width: 180px;
+            line-height: 30px;
+            margin: 0 auto;
+        }
+
+        .gluten {
+            margin-top: 150px;
+            
+            height:250px;
+             position:relative;
+             }
+
+
+            .gluten .lastblue {
+                 background-color: rgb(45,58,75);
+                position:relative;
+                z-index:5;
+            }
+
+        .blur {
+            width: 800px;
+            background-color:rgba(43,56,73,.8);
+            line-height:160px;
+            text-align: center;
+           height:150px;
+           margin-right:-100px;
+             position:absolute;
+           right:0;
+           bottom:-50px;
+           z-index:10;
+
+        }
+
+            .blur i {
+                font-size: 25px;
+                font-weight: 600;
+                font-style: normal;
+                word-spacing: 10px;
+                color: white;
+                font-family:Andalus;          
+
+            }
